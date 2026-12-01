@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T03:14",
+ "updated": "2026-12-01T09:53",
  "config": {
   "tolerance_pct": 0.02,
   "stop_pct": 0.04,
@@ -7,124 +7,6 @@
   "min_touches": 2
  },
  "history": [
-  {
-   "date": "2026-10-17",
-   "scanned": 514,
-   "signals": [
-    {
-     "day_gain_pct": -1.032,
-     "close": 985.98,
-     "support": 993.276,
-     "dist_pct": -0.735,
-     "touches": 6,
-     "kind": "pivot",
-     "vol_ratio": 1.531,
-     "close_pos": 0.501,
-     "stop": 953.545,
-     "target": 1183.176,
-     "ticker": "EQIX",
-     "date": "2026-10-16"
-    },
-    {
-     "day_gain_pct": 2.976,
-     "close": 71.28,
-     "support": 71.062,
-     "dist_pct": 0.307,
-     "touches": 4,
-     "kind": "pivot",
-     "vol_ratio": 1.344,
-     "close_pos": 0.91,
-     "stop": 68.219,
-     "target": 85.536,
-     "ticker": "WMB",
-     "date": "2026-10-16"
-    },
-    {
-     "day_gain_pct": 3.728,
-     "close": 193.92,
-     "support": 190.884,
-     "dist_pct": 1.59,
-     "touches": 4,
-     "kind": "pivot",
-     "vol_ratio": 1.834,
-     "close_pos": 0.937,
-     "stop": 183.249,
-     "target": 232.704,
-     "ticker": "RTX",
-     "date": "2026-10-16"
-    },
-    {
-     "day_gain_pct": 2.41,
-     "close": 171.25,
-     "support": 170.674,
-     "dist_pct": 0.338,
-     "touches": 3,
-     "kind": "pivot",
-     "vol_ratio": 1.239,
-     "close_pos": 0.99,
-     "stop": 163.847,
-     "target": 205.5,
-     "ticker": "CINF",
-     "date": "2026-10-16"
-    },
-    {
-     "day_gain_pct": 2.243,
-     "close": 91.18,
-     "support": 91.88,
-     "dist_pct": -0.761,
-     "touches": 3,
-     "kind": "pivot",
-     "vol_ratio": 1.231,
-     "close_pos": 0.98,
-     "stop": 88.204,
-     "target": 109.416,
-     "ticker": "SO",
-     "date": "2026-10-16"
-    },
-    {
-     "day_gain_pct": 1.059,
-     "close": 22.91,
-     "support": 22.837,
-     "dist_pct": 0.322,
-     "touches": 2,
-     "kind": "pivot",
-     "vol_ratio": 1.241,
-     "close_pos": 0.579,
-     "stop": 21.923,
-     "target": 27.492,
-     "ticker": "KIM",
-     "date": "2026-10-16"
-    },
-    {
-     "day_gain_pct": 2.825,
-     "close": 82.26,
-     "support": 81.606,
-     "dist_pct": 0.801,
-     "touches": 2,
-     "kind": "pivot",
-     "vol_ratio": 2.034,
-     "close_pos": 0.733,
-     "stop": 78.342,
-     "target": 98.712,
-     "ticker": "CCI",
-     "date": "2026-10-16"
-    },
-    {
-     "day_gain_pct": 1.27,
-     "close": 51.02,
-     "support": 50.392,
-     "dist_pct": 1.247,
-     "touches": 0,
-     "kind": "ma50",
-     "vol_ratio": 1.231,
-     "close_pos": 0.79,
-     "stop": 48.376,
-     "target": 61.224,
-     "ticker": "FAST",
-     "date": "2026-10-16"
-    }
-   ]
-  },
   {
    "date": "2026-10-20",
    "scanned": 514,
@@ -3235,6 +3117,138 @@
      "target": 641.484,
      "ticker": "VRTX",
      "date": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "scanned": 514,
+   "signals": [
+    {
+     "day_gain_pct": 2.03,
+     "close": 930.88,
+     "support": 932.609,
+     "dist_pct": -0.185,
+     "touches": 4,
+     "kind": "pivot",
+     "vol_ratio": 1.319,
+     "close_pos": 0.689,
+     "stop": 895.305,
+     "target": 1117.056,
+     "ticker": "PH",
+     "date": "2026-11-30"
+    },
+    {
+     "day_gain_pct": 2.125,
+     "close": 254.69,
+     "support": 252.49,
+     "dist_pct": 0.871,
+     "touches": 3,
+     "kind": "pivot",
+     "vol_ratio": 1.299,
+     "close_pos": 0.563,
+     "stop": 242.39,
+     "target": 305.628,
+     "ticker": "IQV",
+     "date": "2026-11-30"
+    },
+    {
+     "day_gain_pct": -0.131,
+     "close": 228.18,
+     "support": 228.723,
+     "dist_pct": -0.237,
+     "touches": 2,
+     "kind": "pivot",
+     "vol_ratio": 1.952,
+     "close_pos": 0.521,
+     "stop": 219.574,
+     "target": 273.816,
+     "ticker": "HON",
+     "date": "2026-11-30"
+    },
+    {
+     "day_gain_pct": 0.594,
+     "close": 142.16,
+     "support": 142.56,
+     "dist_pct": -0.281,
+     "touches": 2,
+     "kind": "pivot",
+     "vol_ratio": 3.022,
+     "close_pos": 0.698,
+     "stop": 136.858,
+     "target": 170.592,
+     "ticker": "MRK",
+     "date": "2026-11-30"
+    },
+    {
+     "day_gain_pct": 2.492,
+     "close": 236.09,
+     "support": 234.04,
+     "dist_pct": 0.876,
+     "touches": 2,
+     "kind": "pivot",
+     "vol_ratio": 1.751,
+     "close_pos": 0.978,
+     "stop": 224.678,
+     "target": 283.308,
+     "ticker": "AME",
+     "date": "2026-11-30"
+    },
+    {
+     "day_gain_pct": -0.904,
+     "close": 84.43,
+     "support": 83.139,
+     "dist_pct": 1.553,
+     "touches": 2,
+     "kind": "pivot",
+     "vol_ratio": 1.361,
+     "close_pos": 0.588,
+     "stop": 79.813,
+     "target": 101.316,
+     "ticker": "GM",
+     "date": "2026-11-30"
+    },
+    {
+     "day_gain_pct": 5.51,
+     "close": 79.28,
+     "support": 77.784,
+     "dist_pct": 1.923,
+     "touches": 2,
+     "kind": "pivot",
+     "vol_ratio": 1.381,
+     "close_pos": 0.914,
+     "stop": 74.673,
+     "target": 95.136,
+     "ticker": "APH",
+     "date": "2026-11-30"
+    },
+    {
+     "day_gain_pct": -0.702,
+     "close": 94.74,
+     "support": 94.933,
+     "dist_pct": -0.203,
+     "touches": 0,
+     "kind": "ma50",
+     "vol_ratio": 1.919,
+     "close_pos": 0.526,
+     "stop": 91.136,
+     "target": 113.688,
+     "ticker": "MDT",
+     "date": "2026-11-30"
+    },
+    {
+     "day_gain_pct": -1.531,
+     "close": 239.2,
+     "support": 234.875,
+     "dist_pct": 1.841,
+     "touches": 0,
+     "kind": "ma50",
+     "vol_ratio": 1.476,
+     "close_pos": 0.569,
+     "stop": 225.48,
+     "target": 287.04,
+     "ticker": "RMD",
+     "date": "2026-11-30"
     }
    ]
   }
