@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:44",
+ "updated": "2026-12-03T20:58",
  "config": {
   "tolerance_pct": 0.02,
   "stop_pct": 0.04,
@@ -7,82 +7,6 @@
   "min_touches": 2
  },
  "history": [
-  {
-   "date": "2026-10-21",
-   "scanned": 514,
-   "signals": [
-    {
-     "day_gain_pct": 0.083,
-     "close": 72.64,
-     "support": 72.09,
-     "dist_pct": 0.763,
-     "touches": 4,
-     "kind": "pivot",
-     "vol_ratio": 1.236,
-     "close_pos": 0.963,
-     "stop": 69.207,
-     "target": 87.168,
-     "ticker": "TECH",
-     "date": "2026-10-21"
-    },
-    {
-     "day_gain_pct": 1.951,
-     "close": 288.96,
-     "support": 288.572,
-     "dist_pct": 0.135,
-     "touches": 2,
-     "kind": "pivot",
-     "vol_ratio": 3.114,
-     "close_pos": 0.811,
-     "stop": 277.029,
-     "target": 346.752,
-     "ticker": "WAB",
-     "date": "2026-10-21"
-    },
-    {
-     "day_gain_pct": 3.414,
-     "close": 386.47,
-     "support": 380.775,
-     "dist_pct": 1.496,
-     "touches": 2,
-     "kind": "pivot",
-     "vol_ratio": 1.288,
-     "close_pos": 0.715,
-     "stop": 365.544,
-     "target": 463.764,
-     "ticker": "TSLA",
-     "date": "2026-10-21"
-    },
-    {
-     "day_gain_pct": 0.0,
-     "close": 14.97,
-     "support": 14.837,
-     "dist_pct": 0.899,
-     "touches": 0,
-     "kind": "ma50",
-     "vol_ratio": 1.283,
-     "close_pos": 1.0,
-     "stop": 14.243,
-     "target": 17.964,
-     "ticker": "AES",
-     "date": "2026-10-21"
-    },
-    {
-     "day_gain_pct": 0.833,
-     "close": 176.81,
-     "support": 174.354,
-     "dist_pct": 1.409,
-     "touches": 0,
-     "kind": "ma200",
-     "vol_ratio": 1.904,
-     "close_pos": 0.868,
-     "stop": 167.38,
-     "target": 212.172,
-     "ticker": "DVA",
-     "date": "2026-10-21"
-    }
-   ]
-  },
   {
    "date": "2026-10-22",
    "scanned": 514,
@@ -3207,6 +3131,40 @@
      "target": 18.048,
      "ticker": "AES",
      "date": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "scanned": 514,
+   "signals": [
+    {
+     "day_gain_pct": 0.927,
+     "close": 37.02,
+     "support": 36.32,
+     "dist_pct": 1.927,
+     "touches": 3,
+     "kind": "pivot",
+     "vol_ratio": 1.351,
+     "close_pos": 0.86,
+     "stop": 34.867,
+     "target": 44.424,
+     "ticker": "UDR",
+     "date": "2026-12-03"
+    },
+    {
+     "day_gain_pct": -2.437,
+     "close": 218.2,
+     "support": 215.016,
+     "dist_pct": 1.481,
+     "touches": 0,
+     "kind": "ma50",
+     "vol_ratio": 1.493,
+     "close_pos": 0.67,
+     "stop": 206.415,
+     "target": 261.84,
+     "ticker": "CTAS",
+     "date": "2026-12-03"
     }
    ]
   }
