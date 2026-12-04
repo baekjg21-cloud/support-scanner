@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:58",
+ "updated": "2026-12-04T10:37",
  "config": {
   "tolerance_pct": 0.02,
   "stop_pct": 0.04,
@@ -7,138 +7,6 @@
   "min_touches": 2
  },
  "history": [
-  {
-   "date": "2026-10-22",
-   "scanned": 514,
-   "signals": [
-    {
-     "day_gain_pct": -0.028,
-     "close": 72.62,
-     "support": 72.09,
-     "dist_pct": 0.735,
-     "touches": 4,
-     "kind": "pivot",
-     "vol_ratio": 1.472,
-     "close_pos": 0.608,
-     "stop": 69.207,
-     "target": 87.144,
-     "ticker": "TECH",
-     "date": "2026-10-22"
-    },
-    {
-     "day_gain_pct": -0.713,
-     "close": 168.41,
-     "support": 168.214,
-     "dist_pct": 0.116,
-     "touches": 3,
-     "kind": "pivot",
-     "vol_ratio": 3.8,
-     "close_pos": 0.979,
-     "stop": 161.486,
-     "target": 202.092,
-     "ticker": "GL",
-     "date": "2026-10-22"
-    },
-    {
-     "day_gain_pct": 2.818,
-     "close": 121.12,
-     "support": 120.648,
-     "dist_pct": 0.391,
-     "touches": 3,
-     "kind": "pivot",
-     "vol_ratio": 1.336,
-     "close_pos": 0.982,
-     "stop": 115.822,
-     "target": 145.344,
-     "ticker": "WMT",
-     "date": "2026-10-22"
-    },
-    {
-     "day_gain_pct": 3.253,
-     "close": 36.18,
-     "support": 35.989,
-     "dist_pct": 0.53,
-     "touches": 3,
-     "kind": "pivot",
-     "vol_ratio": 1.467,
-     "close_pos": 0.826,
-     "stop": 34.55,
-     "target": 43.416,
-     "ticker": "UDR",
-     "date": "2026-10-22"
-    },
-    {
-     "day_gain_pct": 1.989,
-     "close": 108.19,
-     "support": 108.008,
-     "dist_pct": 0.169,
-     "touches": 2,
-     "kind": "pivot",
-     "vol_ratio": 1.393,
-     "close_pos": 0.991,
-     "stop": 103.687,
-     "target": 129.828,
-     "ticker": "ETR",
-     "date": "2026-10-22"
-    },
-    {
-     "day_gain_pct": 4.728,
-     "close": 62.47,
-     "support": 62.598,
-     "dist_pct": -0.204,
-     "touches": 2,
-     "kind": "pivot",
-     "vol_ratio": 1.24,
-     "close_pos": 0.959,
-     "stop": 60.094,
-     "target": 74.964,
-     "ticker": "AOS",
-     "date": "2026-10-22"
-    },
-    {
-     "day_gain_pct": 2.34,
-     "close": 42.43,
-     "support": 41.868,
-     "dist_pct": 1.341,
-     "touches": 2,
-     "kind": "pivot",
-     "vol_ratio": 1.343,
-     "close_pos": 0.946,
-     "stop": 40.194,
-     "target": 50.916,
-     "ticker": "SW",
-     "date": "2026-10-22"
-    },
-    {
-     "day_gain_pct": -0.653,
-     "close": 165.82,
-     "support": 163.546,
-     "dist_pct": 1.391,
-     "touches": 0,
-     "kind": "ma200",
-     "vol_ratio": 1.346,
-     "close_pos": 0.594,
-     "stop": 157.004,
-     "target": 198.984,
-     "ticker": "NTRS",
-     "date": "2026-10-22"
-    },
-    {
-     "day_gain_pct": -2.62,
-     "close": 114.11,
-     "support": 112.087,
-     "dist_pct": 1.805,
-     "touches": 0,
-     "kind": "ma200",
-     "vol_ratio": 1.873,
-     "close_pos": 0.931,
-     "stop": 107.604,
-     "target": 136.932,
-     "ticker": "NEM",
-     "date": "2026-10-22"
-    }
-   ]
-  },
   {
    "date": "2026-10-23",
    "scanned": 514,
@@ -3164,6 +3032,96 @@
      "stop": 206.415,
      "target": 261.84,
      "ticker": "CTAS",
+     "date": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "scanned": 514,
+   "signals": [
+    {
+     "day_gain_pct": 0.313,
+     "close": 76.8,
+     "support": 76.363,
+     "dist_pct": 0.572,
+     "touches": 2,
+     "kind": "pivot",
+     "vol_ratio": 1.244,
+     "close_pos": 0.577,
+     "stop": 73.309,
+     "target": 92.16,
+     "ticker": "PEG",
+     "date": "2026-12-03"
+    },
+    {
+     "day_gain_pct": -1.522,
+     "close": 107.39,
+     "support": 106.912,
+     "dist_pct": 0.447,
+     "touches": 0,
+     "kind": "ma200",
+     "vol_ratio": 1.394,
+     "close_pos": 0.801,
+     "stop": 102.636,
+     "target": 128.868,
+     "ticker": "EBAY",
+     "date": "2026-12-03"
+    },
+    {
+     "day_gain_pct": -1.762,
+     "close": 178.93,
+     "support": 177.758,
+     "dist_pct": 0.659,
+     "touches": 0,
+     "kind": "ma50",
+     "vol_ratio": 1.383,
+     "close_pos": 0.856,
+     "stop": 170.648,
+     "target": 214.716,
+     "ticker": "BR",
+     "date": "2026-12-03"
+    },
+    {
+     "day_gain_pct": -3.601,
+     "close": 55.14,
+     "support": 54.336,
+     "dist_pct": 1.479,
+     "touches": 0,
+     "kind": "ma200",
+     "vol_ratio": 1.24,
+     "close_pos": 0.632,
+     "stop": 52.163,
+     "target": 66.168,
+     "ticker": "FISV",
+     "date": "2026-12-03"
+    },
+    {
+     "day_gain_pct": -2.352,
+     "close": 218.39,
+     "support": 215.019,
+     "dist_pct": 1.568,
+     "touches": 0,
+     "kind": "ma50",
+     "vol_ratio": 1.855,
+     "close_pos": 0.705,
+     "stop": 206.419,
+     "target": 262.068,
+     "ticker": "CTAS",
+     "date": "2026-12-03"
+    },
+    {
+     "day_gain_pct": -3.742,
+     "close": 102.11,
+     "support": 100.209,
+     "dist_pct": 1.897,
+     "touches": 0,
+     "kind": "ma200",
+     "vol_ratio": 1.248,
+     "close_pos": 0.712,
+     "stop": 96.2,
+     "target": 122.532,
+     "ticker": "ABT",
      "date": "2026-12-03"
     }
    ]
