@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:04",
+ "updated": "2026-12-09T05:35",
  "config": {
   "tolerance_pct": 0.02,
   "stop_pct": 0.04,
@@ -7,11 +7,6 @@
   "min_touches": 2
  },
  "history": [
-  {
-   "date": "2026-10-28",
-   "scanned": 514,
-   "signals": []
-  },
   {
    "date": "2026-10-29",
    "scanned": 514,
@@ -3066,6 +3061,26 @@
      "target": 3884.472,
      "ticker": "AZO",
      "date": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "scanned": 514,
+   "signals": [
+    {
+     "day_gain_pct": 1.375,
+     "close": 162.95,
+     "support": 163.86,
+     "dist_pct": -0.555,
+     "touches": 2,
+     "kind": "pivot",
+     "vol_ratio": 1.498,
+     "close_pos": 0.712,
+     "stop": 157.306,
+     "target": 195.54,
+     "ticker": "STT",
+     "date": "2026-12-08"
     }
    ]
   }
