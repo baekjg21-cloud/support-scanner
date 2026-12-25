@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:22",
+ "updated": "2026-12-25T01:14",
  "config": {
   "tolerance_pct": 0.02,
   "stop_pct": 0.04,
@@ -7,40 +7,6 @@
   "min_touches": 2
  },
  "history": [
-  {
-   "date": "2026-11-13",
-   "scanned": 514,
-   "signals": [
-    {
-     "day_gain_pct": -0.47,
-     "close": 76.18,
-     "support": 76.216,
-     "dist_pct": -0.047,
-     "touches": 3,
-     "kind": "pivot",
-     "vol_ratio": 1.229,
-     "close_pos": 0.761,
-     "stop": 73.167,
-     "target": 91.416,
-     "ticker": "REG",
-     "date": "2026-11-11"
-    },
-    {
-     "day_gain_pct": 0.598,
-     "close": 57.24,
-     "support": 56.29,
-     "dist_pct": 1.688,
-     "touches": 0,
-     "kind": "ma200",
-     "vol_ratio": 1.837,
-     "close_pos": 0.663,
-     "stop": 54.038,
-     "target": 68.688,
-     "ticker": "OXY",
-     "date": "2026-11-11"
-    }
-   ]
-  },
   {
    "date": "2026-11-14",
    "scanned": 514,
@@ -2352,6 +2318,40 @@
      "target": 272.916,
      "ticker": "PGR",
      "date": "2026-12-22"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "scanned": 514,
+   "signals": [
+    {
+     "day_gain_pct": 0.996,
+     "close": 75.02,
+     "support": 75.687,
+     "dist_pct": -0.881,
+     "touches": 2,
+     "kind": "pivot",
+     "vol_ratio": 1.332,
+     "close_pos": 0.761,
+     "stop": 72.66,
+     "target": 90.024,
+     "ticker": "PEG",
+     "date": "2026-12-23"
+    },
+    {
+     "day_gain_pct": 1.062,
+     "close": 1426.35,
+     "support": 1412.177,
+     "dist_pct": 1.004,
+     "touches": 0,
+     "kind": "ma50",
+     "vol_ratio": 1.451,
+     "close_pos": 0.845,
+     "stop": 1355.69,
+     "target": 1711.62,
+     "ticker": "GWW",
+     "date": "2026-12-23"
     }
    ]
   }
