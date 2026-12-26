@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:14",
+ "updated": "2026-12-26T01:04",
  "config": {
   "tolerance_pct": 0.02,
   "stop_pct": 0.04,
@@ -7,26 +7,6 @@
   "min_touches": 2
  },
  "history": [
-  {
-   "date": "2026-11-14",
-   "scanned": 514,
-   "signals": [
-    {
-     "day_gain_pct": 1.241,
-     "close": 102.01,
-     "support": 101.65,
-     "dist_pct": 0.354,
-     "touches": 0,
-     "kind": "ma200",
-     "vol_ratio": 1.393,
-     "close_pos": 0.693,
-     "stop": 97.584,
-     "target": 122.412,
-     "ticker": "CSCO",
-     "date": "2026-11-12"
-    }
-   ]
-  },
   {
    "date": "2026-11-17",
    "scanned": 514,
@@ -2354,6 +2334,11 @@
      "date": "2026-12-23"
     }
    ]
+  },
+  {
+   "date": "2026-12-26",
+   "scanned": 514,
+   "signals": []
   }
  ]
 }
