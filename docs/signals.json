@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:04",
+ "updated": "2026-12-29T03:36",
  "config": {
   "tolerance_pct": 0.02,
   "stop_pct": 0.04,
@@ -7,40 +7,6 @@
   "min_touches": 2
  },
  "history": [
-  {
-   "date": "2026-11-17",
-   "scanned": 514,
-   "signals": [
-    {
-     "day_gain_pct": -0.014,
-     "close": 72.79,
-     "support": 72.011,
-     "dist_pct": 1.082,
-     "touches": 4,
-     "kind": "pivot",
-     "vol_ratio": 1.686,
-     "close_pos": 0.571,
-     "stop": 69.131,
-     "target": 87.348,
-     "ticker": "TECH",
-     "date": "2026-11-16"
-    },
-    {
-     "day_gain_pct": 0.618,
-     "close": 76.58,
-     "support": 76.216,
-     "dist_pct": 0.478,
-     "touches": 3,
-     "kind": "pivot",
-     "vol_ratio": 1.342,
-     "close_pos": 0.774,
-     "stop": 73.167,
-     "target": 91.896,
-     "ticker": "REG",
-     "date": "2026-11-16"
-    }
-   ]
-  },
   {
    "date": "2026-11-18",
    "scanned": 514,
@@ -2339,6 +2305,26 @@
    "date": "2026-12-26",
    "scanned": 514,
    "signals": []
+  },
+  {
+   "date": "2026-12-29",
+   "scanned": 514,
+   "signals": [
+    {
+     "day_gain_pct": -2.981,
+     "close": 17.9,
+     "support": 17.893,
+     "dist_pct": 0.04,
+     "touches": 0,
+     "kind": "ma200",
+     "vol_ratio": 1.374,
+     "close_pos": 0.698,
+     "stop": 17.177,
+     "target": 21.48,
+     "ticker": "NCLH",
+     "date": "2026-12-28"
+    }
+   ]
   }
  ]
 }
