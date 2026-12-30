@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:36",
+ "updated": "2026-12-30T01:51",
  "config": {
   "tolerance_pct": 0.02,
   "stop_pct": 0.04,
@@ -7,54 +7,6 @@
   "min_touches": 2
  },
  "history": [
-  {
-   "date": "2026-11-18",
-   "scanned": 514,
-   "signals": [
-    {
-     "day_gain_pct": -2.151,
-     "close": 309.29,
-     "support": 311.87,
-     "dist_pct": -0.827,
-     "touches": 3,
-     "kind": "pivot",
-     "vol_ratio": 1.217,
-     "close_pos": 0.542,
-     "stop": 299.395,
-     "target": 371.148,
-     "ticker": "PANW",
-     "date": "2026-11-17"
-    },
-    {
-     "day_gain_pct": 2.195,
-     "close": 317.54,
-     "support": 317.041,
-     "dist_pct": 0.157,
-     "touches": 2,
-     "kind": "pivot",
-     "vol_ratio": 1.429,
-     "close_pos": 0.842,
-     "stop": 304.359,
-     "target": 381.048,
-     "ticker": "SYK",
-     "date": "2026-11-17"
-    },
-    {
-     "day_gain_pct": 0.201,
-     "close": 14.97,
-     "support": 14.778,
-     "dist_pct": 1.298,
-     "touches": 0,
-     "kind": "ma50",
-     "vol_ratio": 2.093,
-     "close_pos": 0.75,
-     "stop": 14.187,
-     "target": 17.964,
-     "ticker": "AES",
-     "date": "2026-11-17"
-    }
-   ]
-  },
   {
    "date": "2026-11-19",
    "scanned": 514,
@@ -2308,6 +2260,26 @@
   },
   {
    "date": "2026-12-29",
+   "scanned": 514,
+   "signals": [
+    {
+     "day_gain_pct": -2.981,
+     "close": 17.9,
+     "support": 17.893,
+     "dist_pct": 0.04,
+     "touches": 0,
+     "kind": "ma200",
+     "vol_ratio": 1.374,
+     "close_pos": 0.698,
+     "stop": 17.177,
+     "target": 21.48,
+     "ticker": "NCLH",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "scanned": 514,
    "signals": [
     {
